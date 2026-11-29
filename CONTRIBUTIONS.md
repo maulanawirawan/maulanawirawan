@@ -4,7 +4,7 @@ Every PR I've sent upstream, grouped by project. Status badges are live.
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Amerged%2520-user%253Amaulanawirawan&query=%24.total_count&label=merged%20upstream&style=flat-square&color=39ff14" alt="merged upstream"/> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Aopen%2520-user%253Amaulanawirawan&query=%24.total_count&label=open%20upstream&style=flat-square&color=00f0ff" alt="open upstream"/>
 
-Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (8)
+Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (1) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (9)
 
 [← back to profile](README.md)
 
@@ -237,6 +237,14 @@ Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (
 | [#2779](https://github.com/projectdiscovery/httpx/pull/2779) · fix(runner): store only the responses -fd keeps with -sr | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/httpx/2779?style=flat-square&label=) |
 | [#2777](https://github.com/projectdiscovery/httpx/pull/2777) · fix(runner): compare the whole favicon hash for -ffc | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/httpx/2777?style=flat-square&label=) |
 
+## interactsh
+
+<sub>[projectdiscovery/interactsh](https://github.com/projectdiscovery/interactsh) · 1 PRs · 0 merged · 1 open</sub>
+
+| PR | Status |
+|---|---|
+| [#1553](https://github.com/projectdiscovery/interactsh/pull/1553) · fix(client): apply -dns-only, -http-only and -smtp-only to JSON output | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/interactsh/1553?style=flat-square&label=) |
+
 ## katana
 
 <sub>[projectdiscovery/katana](https://github.com/projectdiscovery/katana) · 1 PRs · 0 merged · 1 open</sub>
@@ -261,6 +269,14 @@ Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (
 |---|---|
 | [#2032](https://github.com/projectdiscovery/subfinder/pull/2032) · fix(sources): mark reconeer as key-required | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/subfinder/2032?style=flat-square&label=) |
 
+## tlsx
+
+<sub>[projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) · 1 PRs · 0 merged · 1 open</sub>
+
+| PR | Status |
+|---|---|
+| [#1053](https://github.com/projectdiscovery/tlsx/pull/1053) · fix(clients): ignore a trailing dot when checking for a mismatched certificate | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/tlsx/1053?style=flat-square&label=) |
+
 ## wappalyzergo
 
 <sub>[projectdiscovery/wappalyzergo](https://github.com/projectdiscovery/wappalyzergo) · 1 PRs · 0 merged · 0 open</sub>
@@ -271,10 +287,11 @@ Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (
 
 ## security_content
 
-<sub>[splunk/security_content](https://github.com/splunk/security_content) · 8 PRs · 8 merged · 0 open</sub>
+<sub>[splunk/security_content](https://github.com/splunk/security_content) · 9 PRs · 8 merged · 1 open</sub>
 
 | PR | Status |
 |---|---|
+| [#4461](https://github.com/splunk/security_content/pull/4461) · Fix typos in story narratives, baselines, playbooks and a data source | ![](https://img.shields.io/github/pulls/detail/state/splunk/security_content/4461?style=flat-square&label=) |
 | [#4459](https://github.com/splunk/security_content/pull/4459) · Fix typos in analytic stories text fields | ![](https://img.shields.io/github/pulls/detail/state/splunk/security_content/4459?style=flat-square&label=) |
 | [#4458](https://github.com/splunk/security_content/pull/4458) · Fix typos in application detections text fields | ![](https://img.shields.io/github/pulls/detail/state/splunk/security_content/4458?style=flat-square&label=) |
 | [#4457](https://github.com/splunk/security_content/pull/4457) · Fix typos in network detections text fields | ![](https://img.shields.io/github/pulls/detail/state/splunk/security_content/4457?style=flat-square&label=) |
