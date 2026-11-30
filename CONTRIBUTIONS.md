@@ -4,13 +4,13 @@ Every PR I've sent upstream, grouped by project. Status badges are live.
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Amerged%2520-user%253Amaulanawirawan&query=%24.total_count&label=merged%20upstream&style=flat-square&color=39ff14" alt="merged upstream"/> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Aopen%2520-user%253Amaulanawirawan&query=%24.total_count&label=open%20upstream&style=flat-square&color=00f0ff" alt="open upstream"/>
 
-Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (1) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (9)
+Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (9)
 
 [← back to profile](README.md)
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 78 PRs · 48 merged · 21 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 78 PRs · 51 merged · 18 open</sub>
 
 | PR | Status |
 |---|---|
@@ -141,7 +141,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (
 
 ## Azure-Sentinel
 
-<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 0 merged · 18 open</sub>
+<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 4 merged · 14 open</sub>
 
 | PR | Status |
 |---|---|
@@ -271,10 +271,11 @@ Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (
 
 ## tlsx
 
-<sub>[projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) · 1 PRs · 0 merged · 1 open</sub>
+<sub>[projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) · 2 PRs · 0 merged · 2 open</sub>
 
 | PR | Status |
 |---|---|
+| [#1055](https://github.com/projectdiscovery/tlsx/pull/1055) · feat(tls): accept the SecP256r1MLKEM768 and SecP384r1MLKEM1024 groups in -tls-groups | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/tlsx/1055?style=flat-square&label=) |
 | [#1053](https://github.com/projectdiscovery/tlsx/pull/1053) · fix(clients): ignore a trailing dot when checking for a mismatched certificate | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/tlsx/1053?style=flat-square&label=) |
 
 ## wappalyzergo
