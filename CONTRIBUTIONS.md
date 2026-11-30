@@ -4,16 +4,20 @@ Every PR I've sent upstream, grouped by project. Status badges are live.
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Amerged%2520-user%253Amaulanawirawan&query=%24.total_count&label=merged%20upstream&style=flat-square&color=39ff14" alt="merged upstream"/> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Aopen%2520-user%253Amaulanawirawan&query=%24.total_count&label=open%20upstream&style=flat-square&color=00f0ff" alt="open upstream"/>
 
-Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (9)
+Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (9)
 
 [← back to profile](README.md)
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 78 PRs · 51 merged · 18 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 82 PRs · 54 merged · 19 open</sub>
 
 | PR | Status |
 |---|---|
+| [#18169](https://github.com/projectdiscovery/nuclei-templates/pull/18169) · CVE-2026-129171 - NginxPulse < 1.6.26 - Unauthenticated SQL Injection | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18169?style=flat-square&label=) |
+| [#18167](https://github.com/projectdiscovery/nuclei-templates/pull/18167) · CVE-2026-106125 - Sneeit Framework <= 8.7 - Unauthenticated RCE | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18167?style=flat-square&label=) |
+| [#18165](https://github.com/projectdiscovery/nuclei-templates/pull/18165) · CVE-2026-118168 - MapPress < 2.97.15 - Unauthenticated User Email Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18165?style=flat-square&label=) |
+| [#18158](https://github.com/projectdiscovery/nuclei-templates/pull/18158) · CVE-2026-110706 - Postie <= 1.9.89 - Unauthenticated Debug Output Exposure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18158?style=flat-square&label=) |
 | [#18134](https://github.com/projectdiscovery/nuclei-templates/pull/18134) · fix: remove duplicate tags in 27 templates | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18134?style=flat-square&label=) |
 | [#18133](https://github.com/projectdiscovery/nuclei-templates/pull/18133) · CVE-2026-109367: All in One SEO <= 5.0.3 - Unauthenticated Smart Tag Injection via Search Term | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18133?style=flat-square&label=) |
 | [#18038](https://github.com/projectdiscovery/nuclei-templates/pull/18038) · Members <= 3.3.1 - Unauthenticated Private Site Bypass via Login-Path Exemption Query-Var Override (CVE-2026-134748) | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18038?style=flat-square&label=) |
@@ -141,7 +145,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (78) · [Scrapling](#scrapling) (
 
 ## Azure-Sentinel
 
-<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 4 merged · 14 open</sub>
+<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 6 merged · 15 open</sub>
 
 | PR | Status |
 |---|---|
