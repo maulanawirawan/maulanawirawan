@@ -4,13 +4,13 @@ Every PR I've sent upstream, grouped by project. Status badges are live.
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Amerged%2520-user%253Amaulanawirawan&query=%24.total_count&label=merged%20upstream&style=flat-square&color=39ff14" alt="merged upstream"/> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Aopen%2520-user%253Amaulanawirawan&query=%24.total_count&label=open%20upstream&style=flat-square&color=00f0ff" alt="open upstream"/>
 
-Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (9)
+Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (10)
 
 [← back to profile](README.md)
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 82 PRs · 54 merged · 19 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 82 PRs · 55 merged · 18 open</sub>
 
 | PR | Status |
 |---|---|
@@ -145,7 +145,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (
 
 ## Azure-Sentinel
 
-<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 6 merged · 15 open</sub>
+<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 7 merged · 14 open</sub>
 
 | PR | Status |
 |---|---|
@@ -292,10 +292,11 @@ Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (
 
 ## security_content
 
-<sub>[splunk/security_content](https://github.com/splunk/security_content) · 9 PRs · 8 merged · 1 open</sub>
+<sub>[splunk/security_content](https://github.com/splunk/security_content) · 10 PRs · 10 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
+| [#4466](https://github.com/splunk/security_content/pull/4466) · Replace revoked ATT&CK technique IDs in five detections | ![](https://img.shields.io/github/pulls/detail/state/splunk/security_content/4466?style=flat-square&label=) |
 | [#4461](https://github.com/splunk/security_content/pull/4461) · Fix typos in story narratives, baselines, playbooks and a data source | ![](https://img.shields.io/github/pulls/detail/state/splunk/security_content/4461?style=flat-square&label=) |
 | [#4459](https://github.com/splunk/security_content/pull/4459) · Fix typos in analytic stories text fields | ![](https://img.shields.io/github/pulls/detail/state/splunk/security_content/4459?style=flat-square&label=) |
 | [#4458](https://github.com/splunk/security_content/pull/4458) · Fix typos in application detections text fields | ![](https://img.shields.io/github/pulls/detail/state/splunk/security_content/4458?style=flat-square&label=) |
