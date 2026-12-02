@@ -4,16 +4,22 @@ Every PR I've sent upstream, grouped by project. Status badges are live.
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Amerged%2520-user%253Amaulanawirawan&query=%24.total_count&label=merged%20upstream&style=flat-square&color=39ff14" alt="merged upstream"/> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Aopen%2520-user%253Amaulanawirawan&query=%24.total_count&label=open%20upstream&style=flat-square&color=00f0ff" alt="open upstream"/>
 
-Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (10)
+Jump to: [nuclei-templates](#nuclei-templates) (88) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (10)
 
 [← back to profile](README.md)
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 82 PRs · 55 merged · 18 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 88 PRs · 63 merged · 16 open</sub>
 
 | PR | Status |
 |---|---|
+| [#18194](https://github.com/projectdiscovery/nuclei-templates/pull/18194) · CVE-2026-136488 - GeoDirectory <= 2.8.208 - SQL Injection | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18194?style=flat-square&label=) |
+| [#18193](https://github.com/projectdiscovery/nuclei-templates/pull/18193) · CVE-2026-93389 - LiteSpeed Cache <= 7.9.1 - WooCommerce Store API Cart Cache Exposure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18193?style=flat-square&label=) |
+| [#18192](https://github.com/projectdiscovery/nuclei-templates/pull/18192) · CVE-2026-107654 - One to one user Chat by WPGuppy <= 1.1.6 - SQL Injection | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18192?style=flat-square&label=) |
+| [#18191](https://github.com/projectdiscovery/nuclei-templates/pull/18191) · CVE-2026-14491 - WP Duplicate <= 1.1.11 - Path Traversal | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18191?style=flat-square&label=) |
+| [#18190](https://github.com/projectdiscovery/nuclei-templates/pull/18190) · CVE-2026-114434 - Video Conferencing with Zoom < 4.7.0 - Unauthenticated Meeting SDK Signature Issuance | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18190?style=flat-square&label=) |
+| [#18189](https://github.com/projectdiscovery/nuclei-templates/pull/18189) · CVE-2026-123044 - ContentPen < 1.1.1 - API Key Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18189?style=flat-square&label=) |
 | [#18169](https://github.com/projectdiscovery/nuclei-templates/pull/18169) · CVE-2026-129171 - NginxPulse < 1.6.26 - Unauthenticated SQL Injection | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18169?style=flat-square&label=) |
 | [#18167](https://github.com/projectdiscovery/nuclei-templates/pull/18167) · CVE-2026-106125 - Sneeit Framework <= 8.7 - Unauthenticated RCE | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18167?style=flat-square&label=) |
 | [#18165](https://github.com/projectdiscovery/nuclei-templates/pull/18165) · CVE-2026-118168 - MapPress < 2.97.15 - Unauthenticated User Email Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18165?style=flat-square&label=) |
@@ -145,7 +151,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (
 
 ## Azure-Sentinel
 
-<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 7 merged · 14 open</sub>
+<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 8 merged · 13 open</sub>
 
 | PR | Status |
 |---|---|
@@ -234,7 +240,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (
 
 ## httpx
 
-<sub>[projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) · 2 PRs · 0 merged · 2 open</sub>
+<sub>[projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) · 2 PRs · 2 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
@@ -251,7 +257,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (
 
 ## katana
 
-<sub>[projectdiscovery/katana](https://github.com/projectdiscovery/katana) · 1 PRs · 0 merged · 1 open</sub>
+<sub>[projectdiscovery/katana](https://github.com/projectdiscovery/katana) · 1 PRs · 1 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
@@ -267,7 +273,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (82) · [Scrapling](#scrapling) (
 
 ## subfinder
 
-<sub>[projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) · 1 PRs · 0 merged · 1 open</sub>
+<sub>[projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) · 1 PRs · 1 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
