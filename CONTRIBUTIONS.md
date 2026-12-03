@@ -10,7 +10,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (88) · [Scrapling](#scrapling) (
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 88 PRs · 63 merged · 16 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 88 PRs · 66 merged · 13 open</sub>
 
 | PR | Status |
 |---|---|
@@ -151,7 +151,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (88) · [Scrapling](#scrapling) (
 
 ## Azure-Sentinel
 
-<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 8 merged · 13 open</sub>
+<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 9 merged · 12 open</sub>
 
 | PR | Status |
 |---|---|
@@ -249,7 +249,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (88) · [Scrapling](#scrapling) (
 
 ## interactsh
 
-<sub>[projectdiscovery/interactsh](https://github.com/projectdiscovery/interactsh) · 1 PRs · 0 merged · 1 open</sub>
+<sub>[projectdiscovery/interactsh](https://github.com/projectdiscovery/interactsh) · 1 PRs · 1 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
@@ -265,7 +265,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (88) · [Scrapling](#scrapling) (
 
 ## nuclei
 
-<sub>[projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) · 1 PRs · 0 merged · 1 open</sub>
+<sub>[projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) · 1 PRs · 1 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
@@ -281,7 +281,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (88) · [Scrapling](#scrapling) (
 
 ## tlsx
 
-<sub>[projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) · 2 PRs · 0 merged · 2 open</sub>
+<sub>[projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx) · 2 PRs · 2 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
