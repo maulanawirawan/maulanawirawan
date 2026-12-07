@@ -4,8 +4,8 @@ Three flags are hidden on my GitHub profile. Same rule as everything else
 here: **proof, not claims**. Don't tell me you found them. Prove it, without
 giving them away.
 
-Each flag looks like `secai{...}` and sits inside one of the animated SVGs on
-the [profile](https://github.com/maulanawirawan). Nothing is behind a login
+Each flag looks like `secai{...}` and sits inside one of the SVGs in
+[`assets/`](assets/). Nothing is behind a login
 and nothing needs a scanner: `view-source`, or opening the raw `.svg`, is the
 whole toolkit. Each flag is wrapped in a different classic encoding.
 

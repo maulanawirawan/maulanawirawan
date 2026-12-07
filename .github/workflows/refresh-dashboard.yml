@@ -1,27 +1,28 @@
-name: Refresh dashboard
+name: Refresh profile
 
 on:
   schedule:
-    - cron: "*/30 * * * *" # every 30 minutes (near-realtime dashboard)
+    - cron: "17 */6 * * *" # every 6 hours
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: refresh-dashboard
+  group: refresh-profile
   cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Regenerate dashboard numbers
-        run: python tools/refresh_dashboard.py
+      - name: Refresh open-source block in README
+        run: python tools/refresh_profile.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Regenerate CONTRIBUTIONS.md
@@ -30,12 +31,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
-          git config user.name "profile-dashboard-bot"
+          git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/self-scan.svg assets/terminal.svg README.md CONTRIBUTIONS.md
+          git add README.md CONTRIBUTIONS.md
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "chore: refresh OSS dashboard [skip ci]"
+            git commit -m "chore: refresh profile numbers [skip ci]"
             git push
           fi
