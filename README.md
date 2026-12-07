@@ -12,7 +12,10 @@ I work on detection engineering, the part of security where a finding only count
 ### Open source
 
 <!--oss:start-->
-**106** pull requests merged into **14** projects I don't own.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=dc0cb22b"/>
+  <img src="assets/pulse-light.svg?v=dc0cb22b" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
+</picture>
 
 | Project | Merged |
 | :-- | --: |
@@ -22,22 +25,28 @@ I work on detection engineering, the part of security where a finding only count
 | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 5 |
 | [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 2 |
 | [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 2 |
-| [and 8 more](CONTRIBUTIONS.md) | 8 |
+| [8 more projects](CONTRIBUTIONS.md) | 8 |
 <!--oss:end-->
 
-<sub>Refreshed from the GitHub API. Every PR is listed in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).</sub>
+<sub>The latest merge, the counts and each project's activity update themselves every six hours from the GitHub API. Every PR is in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).</sub>
 
 &nbsp;
 
 ### Selected work
 
-**[secai](https://github.com/maulanawirawan/secai)** — Agentic security scanner. Rust core, MCP server, and an evidence ladder that keeps unproven findings out of the report.
+<!--work:start-->
+**[secai](https://github.com/maulanawirawan/secai)** &nbsp;<sub>shipped this week</sub><br/>
+Agentic security scanner. Rust core, MCP server, and an evidence ladder that keeps unproven findings out of the report.
 
-**[nightwire](https://github.com/maulanawirawan/nightwire)** — A rain-soaked city of hosts you can fly through, in one 49 KB WebGL2 file. [Live](https://maulanawirawan.github.io/nightwire/)
+**[nightwire](https://github.com/maulanawirawan/nightwire)** &nbsp;<sub>shipped this month · [live](https://maulanawirawan.github.io/nightwire/)</sub><br/>
+A rain-soaked city of hosts you can fly through, in one 49 KB WebGL2 file.
 
-**[sootsayer](https://github.com/maulanawirawan/sootsayer)** — Wildfire-haze outlook for Indonesia's community clinics, on a 3D globe. Rust/WebAssembly. [Live](https://sootsayer.vercel.app)
+**[sootsayer](https://github.com/maulanawirawan/sootsayer)** &nbsp;<sub>shipped this month · [live](https://sootsayer.vercel.app)</sub><br/>
+Wildfire-haze outlook for Indonesia's community clinics, on a 3D globe. Rust/WebAssembly.
 
-**[minetwin](https://github.com/maulanawirawan/minetwin)** — Digital-twin dashboard for coal mining, on simulated data. [Live](https://minetwin-lyart.vercel.app)
+**[minetwin](https://github.com/maulanawirawan/minetwin)** &nbsp;<sub>shipped Sep 2026 · [live](https://minetwin-lyart.vercel.app)</sub><br/>
+Digital-twin dashboard for coal mining, on simulated data.
+<!--work:end-->
 
 <sub>Earlier: medical-imaging research — [mandible segmentation](https://github.com/maulanawirawan/Mandible-Segmentation-with-UNET), [FPN / EfficientNet-B7](https://github.com/maulanawirawan/FPN-with-EFFICIENTNET-B7-backbone-for-Segmentation-Task), [periodontal disease CNN](https://github.com/maulanawirawan/Periodontal-Diseases-with-CNN).</sub>
 
