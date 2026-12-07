@@ -13,8 +13,8 @@ I work on detection engineering, the part of security where a finding only count
 
 <!--oss:start-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=dc0cb22b"/>
-  <img src="assets/pulse-light.svg?v=dc0cb22b" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=0b7ed69a"/>
+  <img src="assets/pulse-light.svg?v=0b7ed69a" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
 </picture>
 
 | Project | Merged |
@@ -25,7 +25,7 @@ I work on detection engineering, the part of security where a finding only count
 | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 5 |
 | [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 2 |
 | [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 2 |
-| [8 more projects](CONTRIBUTIONS.md) | 8 |
+| [7 more projects](CONTRIBUTIONS.md) | 7 |
 <!--oss:end-->
 
 <sub>The latest merge, the counts and each project's activity update themselves every six hours from the GitHub API. Every PR is in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).</sub>

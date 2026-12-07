@@ -4,16 +4,23 @@ Every PR I've sent upstream, grouped by project. Status badges are live.
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Amerged%2520-user%253Amaulanawirawan&query=%24.total_count&label=merged%20upstream&style=flat-square&color=39ff14" alt="merged upstream"/> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Aopen%2520-user%253Amaulanawirawan&query=%24.total_count&label=open%20upstream&style=flat-square&color=00f0ff" alt="open upstream"/>
 
-Jump to: [nuclei-templates](#nuclei-templates) (90) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (10)
+Jump to: [nuclei-templates](#nuclei-templates) (97) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (10)
 
 [← back to profile](README.md)
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 90 PRs · 69 merged · 11 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 97 PRs · 70 merged · 17 open</sub>
 
 | PR | Status |
 |---|---|
+| [#18327](https://github.com/projectdiscovery/nuclei-templates/pull/18327) · CVE-2026-83560 - New User Approve < 3.2.10 - Unauthenticated User Data Exposure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18327?style=flat-square&label=) |
+| [#18317](https://github.com/projectdiscovery/nuclei-templates/pull/18317) · CVE-2026-107659 - Modula Image Gallery <= 3.0.11 - Gallery Password Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18317?style=flat-square&label=) |
+| [#18316](https://github.com/projectdiscovery/nuclei-templates/pull/18316) · CVE-2026-111975 - GiveWP < 4.19.2.1 - Anonymous Donor Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18316?style=flat-square&label=) |
+| [#18315](https://github.com/projectdiscovery/nuclei-templates/pull/18315) · CVE-2026-136152 - Prevent Direct Access < 2.8.9.2 - Information Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18315?style=flat-square&label=) |
+| [#18314](https://github.com/projectdiscovery/nuclei-templates/pull/18314) · CVE-2026-118203 - Events Manager <= 7.4.10 - Sensitive Information Exposure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18314?style=flat-square&label=) |
+| [#18312](https://github.com/projectdiscovery/nuclei-templates/pull/18312) · CVE-2026-145179 - StoreEngine < 2.7.1 - Webhook Secret Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18312?style=flat-square&label=) |
+| [#18311](https://github.com/projectdiscovery/nuclei-templates/pull/18311) · ssh-pqc-key-exchange - SSH Post-Quantum Key Exchange - Detect | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18311?style=flat-square&label=) |
 | [#18260](https://github.com/projectdiscovery/nuclei-templates/pull/18260) · tls-pqc-key-exchange - TLS Post-Quantum (ML-KEM) Key Exchange - Detect | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18260?style=flat-square&label=) |
 | [#18259](https://github.com/projectdiscovery/nuclei-templates/pull/18259) · CVE-2026-109586 - WP STAGING <= 4.17.0 - Staging Login Gate Bypass | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18259?style=flat-square&label=) |
 | [#18194](https://github.com/projectdiscovery/nuclei-templates/pull/18194) · CVE-2026-136488 - GeoDirectory <= 2.8.208 - SQL Injection | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18194?style=flat-square&label=) |
@@ -234,7 +241,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (90) · [Scrapling](#scrapling) (
 
 ## webappanalyzer
 
-<sub>[enthec/webappanalyzer](https://github.com/enthec/webappanalyzer) · 1 PRs · 0 merged · 1 open</sub>
+<sub>[enthec/webappanalyzer](https://github.com/enthec/webappanalyzer) · 1 PRs · 1 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
