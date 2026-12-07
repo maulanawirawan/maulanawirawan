@@ -46,7 +46,7 @@ def fetch_prs():
     items, page = [], 1
     while True:
         data = api(
-            f"search/issues?q=is:pr+author:{USER}+-user:{USER}"
+            f"search/issues?q=is:pr+is:public+author:{USER}+-user:{USER}"
             f"&per_page=100&page={page}&sort=created&order=desc"
         )
         items += data["items"]

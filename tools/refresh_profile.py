@@ -195,8 +195,8 @@ def write_if_changed(path, content):
 
 
 def main():
-    merged, _ = search(f"author:{USER} type:pr is:merged -user:{USER}")
-    _, in_review = search(f"author:{USER} type:pr is:open -user:{USER}")
+    merged, _ = search(f"author:{USER} type:pr is:merged is:public -user:{USER}")
+    _, in_review = search(f"author:{USER} type:pr is:open is:public -user:{USER}")
     if not merged:
         raise SystemExit("search returned no merged PRs; leaving everything unchanged")
 
