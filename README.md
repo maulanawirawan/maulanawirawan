@@ -13,8 +13,8 @@ I work on detection engineering, the part of security where a finding only count
 
 <!--oss:start-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=9e2d7ed4"/>
-  <img src="assets/pulse-light.svg?v=9e2d7ed4" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=b64a6c06"/>
+  <img src="assets/pulse-light.svg?v=b64a6c06" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
 </picture>
 
 | Project | Merged |
