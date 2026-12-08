@@ -10,7 +10,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (97) · [Scrapling](#scrapling) (
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 97 PRs · 70 merged · 17 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 97 PRs · 71 merged · 16 open</sub>
 
 | PR | Status |
 |---|---|
@@ -226,7 +226,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (97) · [Scrapling](#scrapling) (
 
 ## sigma
 
-<sub>[SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) · 8 PRs · 5 merged · 3 open</sub>
+<sub>[SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) · 8 PRs · 6 merged · 2 open</sub>
 
 | PR | Status |
 |---|---|

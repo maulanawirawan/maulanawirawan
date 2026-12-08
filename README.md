@@ -13,16 +13,16 @@ I work on detection engineering, the part of security where a finding only count
 
 <!--oss:start-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=0b7ed69a"/>
-  <img src="assets/pulse-light.svg?v=0b7ed69a" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=9e2d7ed4"/>
+  <img src="assets/pulse-light.svg?v=9e2d7ed4" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
 </picture>
 
 | Project | Merged |
 | :-- | --: |
-| [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 70 |
+| [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 71 |
 | [splunk/security_content](https://github.com/splunk/security_content/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 10 |
 | [Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 9 |
-| [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 5 |
+| [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 6 |
 | [projectdiscovery/tlsx](https://github.com/projectdiscovery/tlsx/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 2 |
 | [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 2 |
 | [7 more projects](CONTRIBUTIONS.md) | 7 |
@@ -35,7 +35,7 @@ I work on detection engineering, the part of security where a finding only count
 ### Selected work
 
 <!--work:start-->
-**[secai](https://github.com/maulanawirawan/secai)** &nbsp;<sub>shipped this week</sub><br/>
+**[secai](https://github.com/maulanawirawan/secai)** &nbsp;<sub>shipped this month</sub><br/>
 Agentic security scanner. Rust core, MCP server, and an evidence ladder that keeps unproven findings out of the report.
 
 **[nightwire](https://github.com/maulanawirawan/nightwire)** &nbsp;<sub>shipped this month · [live](https://maulanawirawan.github.io/nightwire/)</sub><br/>
