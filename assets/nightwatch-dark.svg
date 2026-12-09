@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="nwt nwd">
+  <title id="nwt">Night watch</title>
+  <desc id="nwd">Line drawing of a person at a desk at night with the Jakarta skyline and Monas in the window. On the monitor, signals arrive, the noise is struck out and one finding turns gold as proven.</desc>
+  <style>
+    .s{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .f{fill:none;stroke:#30363d;stroke-width:1.5;stroke-linecap:round}
+    .occ{fill:#0d1117;stroke:#8b949e;stroke-width:1.5;stroke-linejoin:round}
+    .bld{fill:none;stroke:#30363d;stroke-width:1.5}
+    .gold{fill:none;stroke:#d4b06a;stroke-width:1.5;stroke-linecap:round}
+    .mono{white-space:pre;font:500 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .eyebrow{font:500 12px 'Inter','SF Pro Text','Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:4px;fill:#6e7681}
+    .head{fill:#6e7681}
+    .rowtxt{fill:#e6edf3}
+    .tag{fill:#d4b06a;letter-spacing:1.5px;opacity:1}
+    .hl{fill:none;stroke:#d4b06a;stroke-width:1;opacity:1}
+    .strike{stroke:#6e7681;stroke-width:1.2}
+    .win{fill:#d4b06a;opacity:.85}
+    .star{fill:#8b949e;opacity:.7}
+
+    .row{animation:rowin 12s infinite both}
+    .noise .rowtxt{animation:fade 12s infinite both;animation-delay:inherit}
+    .strike{stroke-dasharray:320;stroke-dashoffset:0;animation:strike 12s infinite both}
+    .proven .rowtxt{animation:goldtxt 12s infinite both}
+    .tag,.hl{animation:mark 12s infinite both}
+    .win{animation-name:blink;animation-iteration-count:infinite;animation-timing-function:steps(1)}
+    .star{animation:twinkle 5s infinite ease-in-out}
+    .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 2.4s infinite ease-in-out}
+    .steam{animation:steam 4s infinite ease-in-out}
+    .steam2{animation-delay:2s}
+    .cursor{fill:#d4b06a;animation:cur 1.1s infinite steps(1)}
+
+    @keyframes rowin{0%{opacity:0}4%{opacity:1}88%{opacity:1}94%,100%{opacity:0}}
+    @keyframes fade{0%,48%{fill:#e6edf3}56%,100%{fill:#6e7681}}
+    @keyframes strike{0%,48%{stroke-dashoffset:320}58%,100%{stroke-dashoffset:0}}
+    @keyframes goldtxt{0%,58%{fill:#e6edf3}64%,100%{fill:#d4b06a}}
+    @keyframes mark{0%,58%{opacity:0}64%,100%{opacity:1}}
+    @keyframes blink{0%{opacity:.85}70%{opacity:.15}}
+    @keyframes twinkle{0%,100%{opacity:.7}50%{opacity:.15}}
+    @keyframes flicker{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.8)}}
+    @keyframes steam{0%{opacity:0;transform:translateY(4px)}30%{opacity:.8}100%{opacity:0;transform:translateY(-10px)}}
+    @keyframes cur{0%{opacity:1}50%{opacity:0}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+
+  <!-- floor -->
+  <line x1="0" y1="290" x2="1200" y2="290" class="f"/>
+
+  <!-- window with Jakarta skyline -->
+  <rect x="720" y="30" width="440" height="200" rx="3" class="s"/>
+  <circle cx="760" cy="54" r="1.2" class="star" style="animation-delay:0.0s"/>
+  <circle cx="842" cy="46" r="1.2" class="star" style="animation-delay:0.7s"/>
+  <circle cx="980" cy="70" r="1.2" class="star" style="animation-delay:1.4s"/>
+  <circle cx="1010" cy="52" r="1.2" class="star" style="animation-delay:2.1s"/>
+  <circle cx="1120" cy="62" r="1.2" class="star" style="animation-delay:2.8s"/>
+  <circle cx="1148" cy="40" r="1.2" class="star" style="animation-delay:3.5s"/>
+  <circle cx="884" cy="62" r="13" class="gold"/>
+  <circle cx="890" cy="57" r="12" fill="#0d1117"/>
+  <rect x="736" y="160" width="34" height="70" class="bld"/>
+  <rect x="774" y="126" width="22" height="104" class="bld"/>
+  <rect x="800" y="172" width="40" height="58" class="bld"/>
+  <rect x="846" y="108" width="26" height="122" class="bld"/>
+  <rect x="876" y="146" width="44" height="84" class="bld"/>
+  <rect x="958" y="134" width="30" height="96" class="bld"/>
+  <rect x="994" y="166" width="22" height="64" class="bld"/>
+  <rect x="1086" y="120" width="36" height="110" class="bld"/>
+  <rect x="1126" y="156" width="26" height="74" class="bld"/>
+  <!-- Monas -->
+  <path d="M1014 230 L1022 214 L1064 214 L1072 230" class="s"/>
+  <path d="M1034 214 L1037 108 L1049 108 L1052 214" class="s"/>
+  <path d="M1033 108 L1053 108 L1049 100 L1037 100 Z" class="s"/>
+  <path d="M1043 99 C1036 90 1043 84 1043 76 C1050 86 1050 92 1043 99 Z" class="gold flame"/>
+  <rect x="748" y="176" width="3" height="3" class="win" style="animation-duration:4s;animation-delay:0.0s"/>
+  <rect x="758" y="196" width="3" height="3" class="win" style="animation-duration:6s;animation-delay:1.3s"/>
+  <rect x="784" y="142" width="3" height="3" class="win" style="animation-duration:8s;animation-delay:2.6s"/>
+  <rect x="784" y="170" width="3" height="3" class="win" style="animation-duration:5s;animation-delay:3.9s"/>
+  <rect x="814" y="190" width="3" height="3" class="win" style="animation-duration:7s;animation-delay:1.2s"/>
+  <rect x="856" y="128" width="3" height="3" class="win" style="animation-duration:4s;animation-delay:2.5s"/>
+  <rect x="856" y="160" width="3" height="3" class="win" style="animation-duration:6s;animation-delay:3.8s"/>
+  <rect x="890" y="164" width="3" height="3" class="win" style="animation-duration:8s;animation-delay:1.1s"/>
+  <rect x="904" y="186" width="3" height="3" class="win" style="animation-duration:5s;animation-delay:2.4s"/>
+  <rect x="968" y="150" width="3" height="3" class="win" style="animation-duration:7s;animation-delay:3.7s"/>
+  <rect x="978" y="176" width="3" height="3" class="win" style="animation-duration:4s;animation-delay:1.0s"/>
+  <rect x="1000" y="188" width="3" height="3" class="win" style="animation-duration:6s;animation-delay:2.3s"/>
+  <rect x="1098" y="140" width="3" height="3" class="win" style="animation-duration:8s;animation-delay:3.6s"/>
+  <rect x="1112" y="172" width="3" height="3" class="win" style="animation-duration:5s;animation-delay:0.9s"/>
+  <rect x="1134" y="182" width="3" height="3" class="win" style="animation-duration:7s;animation-delay:2.2s"/>
+  <line x1="940" y1="30" x2="940" y2="230" class="s"/>
+  <line x1="712" y1="230" x2="1168" y2="230" class="s"/>
+
+  <!-- desk -->
+  <line x1="120" y1="226" x2="660" y2="226" class="s"/>
+  <line x1="140" y1="226" x2="140" y2="290" class="s"/>
+  <line x1="640" y1="226" x2="640" y2="290" class="s"/>
+
+  <!-- mug -->
+  <path d="M588 206 L590 226 L608 226 L610 206 Z" class="s"/>
+  <path d="M610 211 C619 211 619 221 609 221" class="s"/>
+  <path d="M595 200 C591 194 599 190 595 184" class="f steam"/>
+  <path d="M603 200 C599 194 607 190 603 184" class="f steam steam2"/>
+
+  <!-- monitor -->
+  <rect x="206" y="62" width="348" height="150" rx="6" class="s"/>
+  <line x1="380" y1="212" x2="380" y2="226" class="s"/>
+  <text x="230" y="84" class="mono head">triage · 03:12 WIB</text>
+  <text x="532" y="84" text-anchor="end" class="mono head">noise in · proof out</text>
+  <line x1="222" y1="91" x2="538" y2="91" class="f"/>
+
+  <g class="row noise" style="animation-delay:0.0s">
+    <text x="230" y="104" textLength="202" lengthAdjust="spacing" class="mono rowtxt">sig 0412  ssh   weak kex offered</text>
+    <line x1="228" y1="100" x2="434" y2="100" class="strike" style="animation-delay:0.0s"/>
+  </g>
+  <g class="row noise" style="animation-delay:0.9s">
+    <text x="230" y="120" textLength="189" lengthAdjust="spacing" class="mono rowtxt">sig 0413  http  missing header</text>
+    <line x1="228" y1="116" x2="421" y2="116" class="strike" style="animation-delay:0.9s"/>
+  </g>
+  <g class="row noise" style="animation-delay:1.8s">
+    <text x="230" y="136" textLength="202" lengthAdjust="spacing" class="mono rowtxt">sig 0414  tls   self-signed cert</text>
+    <line x1="228" y1="132" x2="434" y2="132" class="strike" style="animation-delay:1.8s"/>
+  </g>
+  <g class="row proven" style="animation-delay:2.7s">
+    <rect x="222" y="143" width="316" height="13" rx="2" class="hl" style="animation-delay:2.7s"/>
+    <text x="230" y="152" textLength="233" lengthAdjust="spacing" class="mono rowtxt" style="animation-delay:2.7s">sig 0415  wp    pending users exposed</text>
+    <text x="532" y="152" text-anchor="end" class="mono tag" style="animation-delay:2.7s">PROVEN</text>
+  </g>
+  <g class="row noise" style="animation-delay:3.6s">
+    <text x="230" y="168" textLength="195" lengthAdjust="spacing" class="mono rowtxt">sig 0416  dns   wildcard record</text>
+    <line x1="228" y1="164" x2="427" y2="164" class="strike" style="animation-delay:3.6s"/>
+  </g>
+  <rect x="230" y="186" width="7" height="2" class="cursor"/>
+
+  <!-- person, seen from behind -->
+  <path d="M318 290 C318 248 340 232 380 230 C420 232 442 248 442 290" class="occ"/>
+  <circle cx="380" cy="206" r="24" class="occ"/>
+  <path d="M357 200 C360 184 372 179 382 180 C394 181 404 189 404 203" class="s"/>
+
+  <!-- caption -->
+  <text x="0" y="22" class="eyebrow">NIGHT WATCH</text>
+</svg>

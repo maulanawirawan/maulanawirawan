@@ -7,6 +7,11 @@ I work on detection engineering, the part of security where a finding only count
 
 **Now** — building [secai](https://github.com/maulanawirawan/secai), a security scanner that refuses to report what it can't prove.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nightwatch-dark.svg"/>
+  <img src="assets/nightwatch-light.svg" width="100%" alt="Line drawing of a night desk with the Jakarta skyline: signals arrive on the monitor, the noise is struck out, and one finding turns gold as proven"/>
+</picture>
+
 &nbsp;
 
 ### Open source
