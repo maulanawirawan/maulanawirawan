@@ -7,10 +7,7 @@ I work on detection engineering, the part of security where a finding only count
 
 **Now** — building [secai](https://github.com/maulanawirawan/secai), a security scanner that refuses to report what it can't prove.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nightwatch-dark.svg"/>
-  <img src="assets/nightwatch-light.svg" width="100%" alt="Line drawing of a night desk with the Jakarta skyline: signals arrive on the monitor, the noise is struck out, and one finding turns gold as proven"/>
-</picture>
+<img src="assets/nightwatch.svg" width="100%" alt="Illustrated night scene: a person in headphones at three glowing monitors with a cat on the desk, Jakarta skyline and Monas outside; the screens sweep a radar, strike out noise and mark one finding as proven"/>
 
 &nbsp;
 
