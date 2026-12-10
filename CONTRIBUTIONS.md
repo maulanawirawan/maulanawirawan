@@ -10,7 +10,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (97) · [Scrapling](#scrapling) (
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 97 PRs · 73 merged · 14 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 97 PRs · 74 merged · 13 open</sub>
 
 | PR | Status |
 |---|---|
@@ -160,7 +160,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (97) · [Scrapling](#scrapling) (
 
 ## Azure-Sentinel
 
-<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 9 merged · 11 open</sub>
+<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 10 merged · 10 open</sub>
 
 | PR | Status |
 |---|---|
