@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t d">
   <title id="t">Open-source pulse</title>
-  <desc id="d">Latest merge: Add CVE-2026-83560 - New User Approve &lt; 3.2.10 - Unauthenticated User Data Exposure in projectdiscovery/nuclei-templates. 111 pull requests merged upstream, 32 in review, 111 in the last 12 months.</desc>
+  <desc id="d">Latest merge: Fix typos in Detections (root) rule names and descriptions in Azure/Azure-Sentinel. 112 pull requests merged upstream, 31 in review, 112 in the last 12 months.</desc>
   <style>
     .e{font:500 12px 'Inter','SF Pro Text','Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:3.5px;fill:#8b949e}
     .t{font:400 22px 'Inter','SF Pro Text','Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
@@ -8,14 +8,14 @@
     .n{font:500 14px 'Inter','SF Pro Text','Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
   </style>
   <text class="e" x="0" y="22">LATEST MERGE</text>
-  <text class="t" x="0" y="64">CVE-2026-83560 - New User Approve &lt; 3.2.10 - Unauthenticated…</text>
-  <text class="m" x="0" y="94" xml:space="preserve">projectdiscovery/nuclei-templates #18327  ·  9 Dec 2026</text>
+  <text class="t" x="0" y="64">Fix typos in Detections (root) rule names and descriptions</text>
+  <text class="m" x="0" y="94" xml:space="preserve">Azure/Azure-Sentinel #15782  ·  10 Dec 2026</text>
   <text class="e" x="1200" y="22" text-anchor="end">LAST 12 MONTHS</text>
-  <path d="M760.0,104.0 L760.0,104.0 L768.6,104.0 L777.3,104.0 L785.9,104.0 L794.5,104.0 L803.1,104.0 L811.8,104.0 L820.4,104.0 L829.0,104.0 L837.6,104.0 L846.3,104.0 L854.9,104.0 L863.5,104.0 L872.2,104.0 L880.8,104.0 L889.4,104.0 L898.0,104.0 L906.7,104.0 L915.3,104.0 L923.9,104.0 L932.5,104.0 L941.2,104.0 L949.8,104.0 L958.4,104.0 L967.1,104.0 L975.7,104.0 L984.3,104.0 L992.9,104.0 L1001.6,104.0 L1010.2,104.0 L1018.8,104.0 L1027.5,104.0 L1036.1,104.0 L1044.7,104.0 L1053.3,104.0 L1062.0,104.0 L1070.6,104.0 L1079.2,104.0 L1087.8,104.0 L1096.5,104.0 L1105.1,104.0 L1113.7,104.0 L1122.4,104.0 L1131.0,104.0 L1139.6,104.0 L1148.2,104.0 L1156.9,100.9 L1165.5,96.9 L1174.1,85.6 L1182.7,83.6 L1191.4,52.0 L1200.0,91.8 L1200.0,104.0 Z" fill="#d4b06a" fill-opacity="0.08"/>
-  <polyline points="760.0,104.0 768.6,104.0 777.3,104.0 785.9,104.0 794.5,104.0 803.1,104.0 811.8,104.0 820.4,104.0 829.0,104.0 837.6,104.0 846.3,104.0 854.9,104.0 863.5,104.0 872.2,104.0 880.8,104.0 889.4,104.0 898.0,104.0 906.7,104.0 915.3,104.0 923.9,104.0 932.5,104.0 941.2,104.0 949.8,104.0 958.4,104.0 967.1,104.0 975.7,104.0 984.3,104.0 992.9,104.0 1001.6,104.0 1010.2,104.0 1018.8,104.0 1027.5,104.0 1036.1,104.0 1044.7,104.0 1053.3,104.0 1062.0,104.0 1070.6,104.0 1079.2,104.0 1087.8,104.0 1096.5,104.0 1105.1,104.0 1113.7,104.0 1122.4,104.0 1131.0,104.0 1139.6,104.0 1148.2,104.0 1156.9,100.9 1165.5,96.9 1174.1,85.6 1182.7,83.6 1191.4,52.0 1200.0,91.8" fill="none" stroke="#d4b06a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="1200.0" cy="91.8" r="3.5" fill="#d4b06a">
+  <path d="M760.0,104.0 L760.0,104.0 L768.6,104.0 L777.3,104.0 L785.9,104.0 L794.5,104.0 L803.1,104.0 L811.8,104.0 L820.4,104.0 L829.0,104.0 L837.6,104.0 L846.3,104.0 L854.9,104.0 L863.5,104.0 L872.2,104.0 L880.8,104.0 L889.4,104.0 L898.0,104.0 L906.7,104.0 L915.3,104.0 L923.9,104.0 L932.5,104.0 L941.2,104.0 L949.8,104.0 L958.4,104.0 L967.1,104.0 L975.7,104.0 L984.3,104.0 L992.9,104.0 L1001.6,104.0 L1010.2,104.0 L1018.8,104.0 L1027.5,104.0 L1036.1,104.0 L1044.7,104.0 L1053.3,104.0 L1062.0,104.0 L1070.6,104.0 L1079.2,104.0 L1087.8,104.0 L1096.5,104.0 L1105.1,104.0 L1113.7,104.0 L1122.4,104.0 L1131.0,104.0 L1139.6,104.0 L1148.2,104.0 L1156.9,96.0 L1165.5,102.0 L1174.1,84.0 L1182.7,86.0 L1191.4,52.0 L1200.0,92.0 L1200.0,104.0 Z" fill="#d4b06a" fill-opacity="0.08"/>
+  <polyline points="760.0,104.0 768.6,104.0 777.3,104.0 785.9,104.0 794.5,104.0 803.1,104.0 811.8,104.0 820.4,104.0 829.0,104.0 837.6,104.0 846.3,104.0 854.9,104.0 863.5,104.0 872.2,104.0 880.8,104.0 889.4,104.0 898.0,104.0 906.7,104.0 915.3,104.0 923.9,104.0 932.5,104.0 941.2,104.0 949.8,104.0 958.4,104.0 967.1,104.0 975.7,104.0 984.3,104.0 992.9,104.0 1001.6,104.0 1010.2,104.0 1018.8,104.0 1027.5,104.0 1036.1,104.0 1044.7,104.0 1053.3,104.0 1062.0,104.0 1070.6,104.0 1079.2,104.0 1087.8,104.0 1096.5,104.0 1105.1,104.0 1113.7,104.0 1122.4,104.0 1131.0,104.0 1139.6,104.0 1148.2,104.0 1156.9,96.0 1165.5,102.0 1174.1,84.0 1182.7,86.0 1191.4,52.0 1200.0,92.0" fill="none" stroke="#d4b06a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="1200.0" cy="92.0" r="3.5" fill="#d4b06a">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="1200" y="132" text-anchor="end" xml:space="preserve"><tspan class="n">111</tspan><tspan class="m"> merged   </tspan><tspan class="n">32</tspan><tspan class="m"> in review</tspan></text>
+  <text x="1200" y="132" text-anchor="end" xml:space="preserve"><tspan class="n">112</tspan><tspan class="m"> merged   </tspan><tspan class="n">31</tspan><tspan class="m"> in review</tspan></text>
   <rect x="0" y="148" width="1200" height="1" fill="#30363d"/>
 </svg>

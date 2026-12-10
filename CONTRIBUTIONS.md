@@ -160,7 +160,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (97) · [Scrapling](#scrapling) (
 
 ## Azure-Sentinel
 
-<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 10 merged · 10 open</sub>
+<sub>[Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) · 59 PRs · 11 merged · 9 open</sub>
 
 | PR | Status |
 |---|---|
