@@ -15,13 +15,13 @@ I work on detection engineering, the part of security where a finding only count
 
 <!--oss:start-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=ab2a2951"/>
-  <img src="assets/pulse-light.svg?v=ab2a2951" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg?v=35a5827e"/>
+  <img src="assets/pulse-light.svg?v=35a5827e" width="100%" alt="Latest upstream merge, PRs in review, and merges over the last 12 months"/>
 </picture>
 
 | Project | Merged |
 | :-- | --: |
-| [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 74 |
+| [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 75 |
 | [Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 13 |
 | [splunk/security_content](https://github.com/splunk/security_content/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 10 |
 | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma/pulls?q=is%3Apr+author%3Amaulanawirawan+is%3Amerged) | 6 |
