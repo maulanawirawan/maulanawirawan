@@ -7,7 +7,7 @@ Security researcher and open-source contributor based in Indonesia, focused on v
 
 ### What I maintain
 
-**[secai](https://github.com/maulanawirawan/secai)**: an open-source, evidence-first security engine that only reports findings it can prove. It has detection skills, offline triage tools, a Rust core, and an MCP server for AI agents.
+**[secai](https://github.com/maulanawirawan/secai)**: an open-source, evidence-first security engine that only reports findings it can prove. It has detection skills, offline triage tools, a Rust core, and an MCP server for AI agents. I use its lead-to-proof approach for my own research and upstream work. One example is a GitHub Security Advisory for LuaSnip ([GHSA-p8r7-xv6q-xg48](https://github.com/L3MON4D3/LuaSnip/security/advisories/GHSA-p8r7-xv6q-xg48), High 8.8), where secai's workflow audit flags the vulnerable workflow ([details](https://github.com/maulanawirawan/secai#secai-in-practice)).
 
 ### Where I contribute
 
