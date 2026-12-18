@@ -20,7 +20,7 @@ Security researcher and open-source contributor based in Indonesia, focused on v
 I'm a contributor to these projects, not a maintainer.
 
 <!--oss:start-->
-**124** pull requests merged in repos I don't own, last 12 months · [see them all](https://github.com/search?q=author%3Amaulanawirawan+is%3Apr+is%3Amerged+-user%3Amaulanawirawan+-user%3Aastherontechnologies&type=pullrequests)
+**125** pull requests merged in repos I don't own, last 12 months · [see them all](https://github.com/search?q=author%3Amaulanawirawan+is%3Apr+is%3Amerged+-user%3Amaulanawirawan+-user%3Aastherontechnologies&type=pullrequests)
 <!--oss:end-->
 
 <sub>The count is refreshed from the GitHub API every six hours. Every PR, merged or not, is listed in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).</sub>
