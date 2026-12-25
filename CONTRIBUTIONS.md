@@ -4,16 +4,21 @@ Every PR I've sent upstream, grouped by project. Status badges are live.
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Amerged%2520-user%253Amaulanawirawan&query=%24.total_count&label=merged%20upstream&style=flat-square&color=39ff14" alt="merged upstream"/> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Amaulanawirawan%2520type%253Apr%2520is%253Aopen%2520-user%253Amaulanawirawan&query=%24.total_count&label=open%20upstream&style=flat-square&color=00f0ff" alt="open upstream"/>
 
-Jump to: [nuclei-templates](#nuclei-templates) (97) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (10)
+Jump to: [nuclei-templates](#nuclei-templates) (102) · [Scrapling](#scrapling) (3) · [advisory-database](#advisory-database) (5) · [PayloadsAllTheThings](#payloadsallthethings) (1) · [OWASP CheatSheetSeries](#owasp-cheatsheetseries) (1) · [SecLists](#seclists) (1) · [Azure-Sentinel](#azure-sentinel) (59) · [sigma](#sigma) (8) · [webappanalyzer](#webappanalyzer) (1) · [httpx](#httpx) (2) · [interactsh](#interactsh) (1) · [katana](#katana) (1) · [nuclei](#nuclei) (1) · [subfinder](#subfinder) (1) · [tlsx](#tlsx) (2) · [wappalyzergo](#wappalyzergo) (1) · [security_content](#securitycontent) (10)
 
 [← back to profile](README.md)
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 97 PRs · 84 merged · 0 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 102 PRs · 84 merged · 5 open</sub>
 
 | PR | Status |
 |---|---|
+| [#18672](https://github.com/projectdiscovery/nuclei-templates/pull/18672) · CVE-2026-107630 - Email Templates Customizer for WooCommerce <= 1.5.14 - Order Information Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18672?style=flat-square&label=) |
+| [#18671](https://github.com/projectdiscovery/nuclei-templates/pull/18671) · CVE-2026-108107 - PHPNuxBill <= 2025.3.20 - SQL Injection | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18671?style=flat-square&label=) |
+| [#18670](https://github.com/projectdiscovery/nuclei-templates/pull/18670) · CVE-2026-159152 - facileManager < 6.0.11 - SSH Private Key Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18670?style=flat-square&label=) |
+| [#18669](https://github.com/projectdiscovery/nuclei-templates/pull/18669) · CVE-2026-115511 - Pods <= 3.3.9.2 - SQL Injection | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18669?style=flat-square&label=) |
+| [#18668](https://github.com/projectdiscovery/nuclei-templates/pull/18668) · CVE-2026-158949 - Daily Stock Analysis < 3.14.2 - Path Traversal | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18668?style=flat-square&label=) |
 | [#18327](https://github.com/projectdiscovery/nuclei-templates/pull/18327) · CVE-2026-83560 - New User Approve < 3.2.10 - Unauthenticated User Data Exposure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18327?style=flat-square&label=) |
 | [#18317](https://github.com/projectdiscovery/nuclei-templates/pull/18317) · CVE-2026-107659 - Modula Image Gallery <= 3.0.11 - Gallery Password Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18317?style=flat-square&label=) |
 | [#18316](https://github.com/projectdiscovery/nuclei-templates/pull/18316) · CVE-2026-111975 - GiveWP < 4.19.2.1 - Anonymous Donor Disclosure | ![](https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18316?style=flat-square&label=) |
