@@ -10,7 +10,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (102) · [Scrapling](#scrapling) 
 
 ## nuclei-templates
 
-<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 102 PRs · 84 merged · 5 open</sub>
+<sub>[projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) · 102 PRs · 85 merged · 4 open</sub>
 
 | PR | Status |
 |---|---|
