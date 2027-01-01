@@ -141,7 +141,7 @@ Jump to: [nuclei-templates](#nuclei-templates) (102) · [Scrapling](#scrapling) 
 
 ## PayloadsAllTheThings
 
-<sub>[swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) · 1 PRs · 0 merged · 1 open</sub>
+<sub>[swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) · 1 PRs · 1 merged · 0 open</sub>
 
 | PR | Status |
 |---|---|
